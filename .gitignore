@@ -1,0 +1,6 @@
+node_modules/
+.env
+client/frontend/node_modules/
+client/frontend/.env
+server/node_modules/
+server/.envgit rm -r --cached .
